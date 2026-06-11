@@ -1,0 +1,12 @@
+torch>=2.2
+transformers>=4.46,<5
+peft>=0.15,<1
+safetensors>=0.4
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+python-dotenv>=1.0

@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.venv/
+venv/
+
+.env
+.env.*
+!.env.example
+
+# Base model and experiment checkpoints
+esm2_t30_150M_UR50D/
+models/*
+!models/README.md
+
+# Research datasets and generated feature matrices
+data/*
+!data/README.md
+!data/sample_sequences.csv
+ia3_*_features.csv
+
+# Training and evaluation outputs
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+checkpoint-*/
+runs/
+roc_*.png
+batch_prediction_results.csv
+
+# Streamlit and OS artifacts
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
